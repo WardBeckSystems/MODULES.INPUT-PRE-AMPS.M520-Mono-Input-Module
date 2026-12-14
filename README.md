@@ -16,6 +16,8 @@ Ward-Beck Systems M520, 1983|16. Wiki page: [M520 on WBSps.ca](https://wardbecks
 
 **On the WBSps forum (2006|39 - 2014|47):** [12 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 <!-- /module data -->
 
 ## Photos
