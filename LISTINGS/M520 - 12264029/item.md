@@ -19,6 +19,6 @@ These have phantom power, pad, polarity and signal/clip indication, as well as a
 
 Great sounding preamps, with a similar circuit to the M460 and M470. The racking was done primarily in my shop and I will warranty the unit for a year to any buyer.
 
-![M520 - Mono Input Module - 12264029 - 01.jpg](<M520 - Mono Input Module - 12264029 - 01.jpg>)
-![M520 - Mono Input Module - 12264029 - 02.jpg](<M520 - Mono Input Module - 12264029 - 02.jpg>)
-![M520 - Mono Input Module - 12264029 - 03.jpg](<M520 - Mono Input Module - 12264029 - 03.jpg>)
+![M520 - Mono Input Module - 12264029 - 01.jpg](<12264029 - 01.jpg>)
+![M520 - Mono Input Module - 12264029 - 02.jpg](<12264029 - 02.jpg>)
+![M520 - Mono Input Module - 12264029 - 03.jpg](<12264029 - 03.jpg>)
