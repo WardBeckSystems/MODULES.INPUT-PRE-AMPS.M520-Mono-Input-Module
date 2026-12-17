@@ -18,6 +18,8 @@ Ward-Beck Systems M520, 1983|16. Wiki page: [M520 on WBSps.ca](https://wardbecks
 
 **For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 <!-- /module data -->
 
 ## Photos
