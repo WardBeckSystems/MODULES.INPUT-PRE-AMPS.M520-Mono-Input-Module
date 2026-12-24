@@ -4,7 +4,7 @@
 
 ## M520 - Mono Input Module - 12264029
 
-**SOLD** · $727.01 · 2018|51-05-18 · Kitchener, Canada · [details](<M520 - 12264029/item.md>)
+**SOLD** · $726.86 · 2018|51-05-18 · Kitchener, Canada · [details](<M520 - 12264029/item.md>)
 
 <a href="M520%20-%2012264029/12264029%20-%2001.jpg"><img src="M520%20-%2012264029/12264029%20-%2001.jpg" width="200" alt="M520 - Mono Input Module - 12264029 - 01.jpg"></a>
 <a href="M520%20-%2012264029/12264029%20-%2002.jpg"><img src="M520%20-%2012264029/12264029%20-%2002.jpg" width="200" alt="M520 - Mono Input Module - 12264029 - 02.jpg"></a>

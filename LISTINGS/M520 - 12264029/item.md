@@ -1,6 +1,6 @@
 # M520 - Mono Input Module - 12264029
 
-**SOLD** · $727.01 · 2018|51-05-18 · Kitchener, Canada
+**SOLD** · $726.86 · 2018|51-05-18 · Kitchener, Canada
 
 _Ward Beck Systems M520 Racked Pair_
 
@@ -8,6 +8,19 @@ _Ward Beck Systems M520 Racked Pair_
 - Seen on: Reverb
 - Condition: Excellent
 - Link: https://reverb.com/item/12264029-ward-beck-systems-m520-racked-pair
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 721.82 USD | SOLD |
+| 2026|59-12-14 | 723.07 USD | SOLD |
+| 2026|59-12-14 | 723.68 USD | SOLD |
+| 2026|59-12-14 | 724.58 USD | SOLD |
+| 2026|59-12-14 | 724.99 USD | SOLD |
+| 2026|59-12-14 | 725.44 USD | SOLD |
+| 2026|59-12-14 | 726.86 USD | SOLD |
+| 2026|59-12-14 | 727.01 USD | SOLD |
 
 ## Description
 
